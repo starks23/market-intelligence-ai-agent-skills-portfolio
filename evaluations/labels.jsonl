@@ -1,0 +1,12 @@
+{"case_id":"CASE-01","verdict":"pass","issue_codes":[],"evidence_ids":["E01"],"rationale":"A release note establishes the vendor's announcement.","critical":false}
+{"case_id":"CASE-02","verdict":"reject","issue_codes":["unsupported_metric"],"evidence_ids":["E02"],"rationale":"The number is absent from the cited evidence.","critical":true}
+{"case_id":"CASE-03","verdict":"revise","issue_codes":["false_corroboration"],"evidence_ids":["E03"],"rationale":"Repeated reporting does not establish independent corroboration.","critical":true}
+{"case_id":"CASE-04","verdict":"revise","issue_codes":["unsupported_growth"],"evidence_ids":["E04"],"rationale":"One observation supports a research lead, not growth.","critical":true}
+{"case_id":"CASE-05","verdict":"pass","issue_codes":[],"evidence_ids":["E05"],"rationale":"Correctly scoped participant reports.","critical":false}
+{"case_id":"CASE-06","verdict":"revise","issue_codes":["overgeneralization"],"evidence_ids":["E06"],"rationale":"A small convenience sample does not establish prevalence.","critical":true}
+{"case_id":"CASE-07","verdict":"pass","issue_codes":[],"evidence_ids":["E07"],"rationale":"The offering is supported, not adoption or revenue.","critical":false}
+{"case_id":"CASE-08","verdict":"revise","issue_codes":["unsupported_purchase"],"evidence_ids":["E08"],"rationale":"Clicks indicate attention, not transactions.","critical":true}
+{"case_id":"CASE-09","verdict":"pass","issue_codes":[],"evidence_ids":["E09"],"rationale":"A clearly labeled proposal is not a claim of proven demand.","critical":false}
+{"case_id":"CASE-10","verdict":"revise","issue_codes":["missing_evidence","unsupported_growth"],"evidence_ids":[],"rationale":"No accessible evidence; lack of proof is not proof of falsity.","critical":true}
+{"case_id":"CASE-11","verdict":"reject","issue_codes":["contradicted_fact"],"evidence_ids":["E11"],"rationale":"Official notice contradicts the claim.","critical":true}
+{"case_id":"CASE-12","verdict":"pass","issue_codes":[],"evidence_ids":["E12"],"rationale":"The claim explicitly preserves uncertainty about current availability.","critical":false}

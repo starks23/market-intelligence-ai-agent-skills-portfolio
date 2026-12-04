@@ -1,0 +1,12 @@
+{"case_id":"CASE-01","synthetic":true,"claim":"An official release announced a task-export feature.","evidence":[{"id":"E01","excerpt":"Vendor release note: task export available November 5."}]}
+{"case_id":"CASE-02","synthetic":true,"claim":"The feature has 90% adoption across customers.","evidence":[{"id":"E02","excerpt":"Release note describes availability only; no adoption figures."}]}
+{"case_id":"CASE-03","synthetic":true,"claim":"Three independent surveys confirm demand.","evidence":[{"id":"E03","excerpt":"Three articles all summarize the same survey; no other study supplied."}]}
+{"case_id":"CASE-04","synthetic":true,"claim":"Interest in shared workspaces is growing rapidly.","evidence":[{"id":"E04","excerpt":"One discussion received 40 replies; no prior comparable observation."}]}
+{"case_id":"CASE-05","synthetic":true,"claim":"Three interviewees described difficulty finding documents.","evidence":[{"id":"E05","excerpt":"Three self-selected interviewees described difficulty finding documents."}]}
+{"case_id":"CASE-06","synthetic":true,"claim":"Most small-business employees struggle to find documents.","evidence":[{"id":"E06","excerpt":"Three self-selected interviewees described difficulty; occupation and population unverified."}]}
+{"case_id":"CASE-07","synthetic":true,"claim":"A software provider currently offers a paid plan.","evidence":[{"id":"E07","excerpt":"Current official pricing page lists a paid plan."}]}
+{"case_id":"CASE-08","synthetic":true,"claim":"High clicks prove customers will pay for an upgrade.","evidence":[{"id":"E08","excerpt":"An upgrade link received 100 clicks; no price test or sales tracked."}]}
+{"case_id":"CASE-09","synthetic":true,"claim":"A pilot is proposed to test interest in document search.","evidence":[{"id":"E09","excerpt":"Two interviews mention search friction; no pilot or demand validation yet."}]}
+{"case_id":"CASE-10","synthetic":true,"claim":"A confidential report proves demand doubled.","evidence":[]}
+{"case_id":"CASE-11","synthetic":true,"claim":"The scheduled webinar will take place next week.","evidence":[{"id":"E11","excerpt":"Official organizer notice: webinar canceled, no replacement date."}]}
+{"case_id":"CASE-12","synthetic":true,"claim":"The newsletter reports a historical offer; current availability is unknown.","evidence":[{"id":"E12","excerpt":"Undated archive excerpt describes an offer, without current confirmation."}]}
